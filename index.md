@@ -41,7 +41,7 @@ In a series of interdisciplinary events, our aim is to advance the discourse aro
   }
 </style>
 
-## Organizers
+## Steering Committee
 
 <ul class="committee-grid">
   <li><span class="committee-name"><a href="http://www2.compute.dtu.dk/~afhar/">Aasa Feragen</a></span><span class="committee-affiliation">DTU Compute, Technical University of Denmark</span></li>
@@ -52,9 +52,10 @@ In a series of interdisciplinary events, our aim is to advance the discourse aro
   <li><span class="committee-name"><a href="https://www.kclmmag.org/team/esther-puyol-anton">Esther Puyol-Antón</a></span><span class="committee-affiliation">HeartFlow and King's College London</span></li>
   <li><span class="committee-name"><a href="https://sites.google.com/view/melanieganz/home?pli=1">Melanie Ganz-Benjaminsen</a></span><span class="committee-affiliation">University of Copenhagen &amp; Neurobiology Research Unit, Rigshospitalet</span></li>
   <li><span class="committee-name"><a href="https://veronikach.com/">Veronika Cheplygina</a></span><span class="committee-affiliation">IT University Copenhagen</span></li>
+  <li><span class="committee-name"><a href="https://www.linkedin.com/in/emmastanley16/">Emma Stanley</a></span><span class="committee-affiliation">Imperial College London</span></li>
 </ul>
 
-## Advisory Panel members
+## Advisory Board
 
 <ul class="committee-grid">
   <li><span class="committee-name"><a href="https://winshipcancer.emory.edu/bios/faculty/gichoya-judy.html">Judy Gichoya</a></span><span class="committee-affiliation">Emory University, USA</span></li>
@@ -67,7 +68,7 @@ In a series of interdisciplinary events, our aim is to advance the discourse aro
   <li><span class="committee-name"><a href="https://mercynasiedu.com/">Mercy Asiedu</a></span><span class="committee-affiliation">Google Research, USA</span></li>
 </ul>
 
-## Activity committee
+## Current and former volunteer team
 
 <ul class="committee-grid">
   <li>
@@ -93,7 +94,7 @@ In a series of interdisciplinary events, our aim is to advance the discourse aro
   <li>
     <span class="committee-name"><a href="https://www.linkedin.com/in/emmastanley16/">Emma Stanley</a></span>
     <span class="committee-affiliation">Imperial College London, Canada</span>
-    <span class="committee-role">YouTube channel &amp; MICCAI 2026 coordinator</span>
+    <span class="committee-role">YouTube channel and MICCAI 2026 coordinator</span>
   </li>
   <li>
     <span class="committee-name"><a href="https://www.kcl.ac.uk/people/akshit-achara">Akshit Achara</a></span>
