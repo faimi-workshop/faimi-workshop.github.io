@@ -69,12 +69,35 @@ At present, the organizer list below reflects the **FAIMI team coordinating this
   .poster-theme h3 { margin: 0 0 0.8rem; color: #24324b; font-size: 1.05rem; font-weight: 700; }
   .poster-theme ol { margin: 0; padding-left: 1.25rem; }
   .poster-theme li { margin: 0.55rem 0; color: #4c596b; }
+  .award-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem; margin: 1.25rem 0 2rem;
+  }
+  .award-card {
+    overflow: hidden; border: 1px solid #dce4ec; border-radius: 12px;
+    background: #fff; box-shadow: 0 7px 20px rgba(36, 50, 75, 0.09);
+  }
+  .award-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .award-card .award-body { padding: 1.15rem 1.25rem; }
+  .award-card h3 { margin: 0 0 0.55rem; color: #24324b; font-size: 1.15rem; }
+  .award-card .award-paper { margin: 0 0 0.55rem; color: #2e73b8; font-weight: 700; }
+  .award-card .award-authors { margin: 0; color: #606c71; font-size: 0.9rem; }
+  .award-sponsor {
+    display: flex; align-items: center; justify-content: center; gap: 1.25rem;
+    margin: 0 0 1.5rem; padding: 1rem 1.25rem; border-radius: 10px; background: #f1f7ff;
+  }
+  .award-sponsor img { display: block; width: 180px; max-width: 100%; height: auto; }
+  .organising-team-photo {
+    display: block; width: 100%; margin: 1rem 0 2rem; border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(36, 50, 75, 0.12);
+  }
   .schedule-note {
     margin: 0.5rem 0 1rem; padding: 0.75rem 1rem;
     border-left: 4px solid #f0a43c; border-radius: 0 6px 6px 0; background: #fff8ec;
   }
   @media (max-width: 640px) {
-    .poster-themes { grid-template-columns: 1fr; }
+    .poster-themes, .award-grid { grid-template-columns: 1fr; }
+    .award-sponsor { flex-direction: column; text-align: center; }
     .workshop-schedule, .workshop-schedule tbody, .workshop-schedule tr, .workshop-schedule td { display: block; }
     .workshop-schedule { border: 0; border-radius: 0; box-shadow: none; }
     .workshop-schedule thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -217,16 +240,43 @@ Camera-ready Version: **August 15, 2026**
 Workshop: **Sunday, September 27, 2026, The Berlin Room, Strasbourg Conference Centre**
 
 
-## FAIMI-BRIDGE-EPIMI Workshop Award
+## MICCAI 2026 Workshop Awards
 
-<div style="margin: 1rem 0 2rem; padding: 1.5rem; border: 1px solid #dce4ec; border-radius: 12px; background: #f7faff; text-align: center; box-shadow: 0 6px 18px rgba(36, 50, 75, 0.07);">
-  <p style="margin-top: 0;">A <strong>FAIMI-BRIDGE-EPIMI Workshop Award</strong> will be presented at the workshop, generously sponsored by <a href="https://www.heartflow.com/">Heartflow</a>.</p>
-  <a href="https://www.heartflow.com/" aria-label="Visit the Heartflow website">
-    <span style="display: inline-block; padding: 1rem 1.4rem; border-radius: 8px; background: #173f52;">
-      <img src="/images/heartflow-logo-white.svg" alt="Heartflow" style="display: block; width: 210px; max-width: 100%; height: auto;">
-    </span>
-  </a>
+<div class="award-sponsor">
+  <strong>Congratulations to our award recipients!</strong>
+  <span>These awards were generously sponsored by <a href="https://www.heartflow.com/">Heartflow</a>.</span>
 </div>
+
+<div class="award-grid">
+  <article class="award-card">
+    <img src="/images/MICCAI2026/best-paper.jpg" alt="Best Paper Award recipients and workshop organisers at MICCAI 2026">
+    <div class="award-body">
+      <h3>Best Paper Award</h3>
+      <p class="award-paper"><em>On Evaluating Subgroup Discovery in Medical Image Classification</em></p>
+      <p class="award-authors">Alceu Bissoto, Tim Flühmann, Dung Trung Hoang, Emma A. M. Stanley, Raghav Mehta, Ben Glocker, and Lisa M. Koch</p>
+    </div>
+  </article>
+  <article class="award-card">
+    <img src="/images/MICCAI2026/best-paper-runner-up.jpg" alt="Best Paper Award runner-up and workshop organisers at MICCAI 2026">
+    <div class="award-body">
+      <h3>Best Paper Award — Runner-up</h3>
+      <p class="award-paper"><em>An Intersectional Fairness-Aware Framework for Alzheimer&rsquo;s Disease Detection Using Multimodal Data</em></p>
+      <p class="award-authors">Farzaneh Dehghani, Sayeh Bayat, and Mariana Bento</p>
+    </div>
+  </article>
+  <article class="award-card">
+    <img src="/images/MICCAI2026/best-poster.jpg" alt="Best Poster Award recipient and workshop organisers at MICCAI 2026">
+    <div class="award-body">
+      <h3>Best Poster Award</h3>
+      <p class="award-paper"><em>Intersectional Disentangling of Temporal and Acquisition Bias in Fetal Ultrasound</em></p>
+      <p class="award-authors">Aya Elgebaly, Joris Fournel, Benjamin Laine Jønch Jurgensen, Kamil Mikolaj, Anders Nymark Christensen, Martin Grønnebæk Tolsgaard, Claes Ladefoged, and Aasa Feragen</p>
+    </div>
+  </article>
+</div>
+
+## Workshop Organising Team
+
+<img class="organising-team-photo" src="/images/MICCAI2026/organising-team.jpg" alt="Members of the FAIMI, BRIDGE, and EPIMI joint workshop organising team at MICCAI 2026">
 
 
 ## FAIMI Horizon Award
