@@ -60,6 +60,7 @@ Rather, we list a few key references for specific areas of fairness research tha
 *Does encoding of protected characteristics in an AI model necessarily lead to bias?*
 - Brown et al (2023), [Detecting Shortcut Learning for Fair Medical AI Using Shortcut Testing](https://doi.org/10.1038/s41467-023-39902-7), Nature Communications. *Method for detecting when shortcut learning is being used*
 - Zou et al (2023), [Implications of Predicting Race Variables from Medical Images](https://doi.org/10.1126/science.adh4260), Science.
+- Achara et al (2026), [Discovery and Spatial Characterisation of Multiple Shortcut Groups for Auditing Vision Model Bias](https://openreview.net/pdf?id=Kvr5IFcz8t), TMLR. *Method for identifying and characterising shortcut learning as multiple shortcut groups, each having spatial representations of task/shortcut contributions, and quantifying which images are affected by each group*
 
 ### Quantitative comparisons
 - Zhang et al (2022), [Improving the Fairness of Chest X-ray Classifiers](https://proceedings.mlr.press/v174/zhang22a.html), CHIL. *Comparison of multiple approaches for addressing bias in chest X-ray classification and evaluation using different definitions of fairness.*
