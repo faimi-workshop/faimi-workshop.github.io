@@ -47,7 +47,7 @@ In a series of interdisciplinary events, our aim is to advance the discourse aro
   <li><span class="committee-name"><a href="http://www2.compute.dtu.dk/~afhar/">Aasa Feragen</a></span><span class="committee-affiliation">DTU Compute, Technical University of Denmark</span></li>
   <li><span class="committee-name"><a href="https://www.kcl.ac.uk/people/andrew-king">Andrew King</a></span><span class="committee-affiliation">King's College London</span></li>
   <li><span class="committee-name"><a href="https://www.imperial.ac.uk/people/b.glocker">Ben Glocker</a></span><span class="committee-affiliation">Imperial College London</span></li>
-  <li><span class="committee-name"><a href="https://eferrante.github.io/">Enzo Ferrante</a></span><span class="committee-affiliation">CONICET, Universidad de Buenos Aires</span></li>
+  <li><span class="committee-name"><a href="https://eferrante.github.io/">Enzo Ferrante</a></span><span class="committee-affiliation">ITBA, CONICET, Universidad de Buenos Aires</span></li>
   <li><span class="committee-name"><a href="https://e-pet.github.io/">Eike Petersen</a></span><span class="committee-affiliation">Fraunhofer Institute for Digital Medicine MEVIS, Germany</span></li>
   <li><span class="committee-name"><a href="https://www.kclmmag.org/team/esther-puyol-anton">Esther Puyol-Antón</a></span><span class="committee-affiliation">HeartFlow and King's College London</span></li>
   <li><span class="committee-name"><a href="https://sites.google.com/view/melanieganz/home?pli=1">Melanie Ganz-Benjaminsen</a></span><span class="committee-affiliation">University of Copenhagen &amp; Neurobiology Research Unit, Rigshospitalet</span></li>
